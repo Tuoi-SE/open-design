@@ -1,0 +1,19 @@
+{
+  "candidateId": "d478560b-16cc-4a2e-886b-90e938b83a6d",
+  "projectId": "205fb45c-9e2c-4e4e-99ef-5c59118a8bf4",
+  "runId": "478633f4-9f4e-4fc7-b4ab-7d90351d9221",
+  "conversationId": "b8e17fc1-2ac6-4786-bb3b-64b4c302472b",
+  "provenance": {
+    "summary": "Detected from mqg4jzys-05-EDGE-CASES-AND-ERRORS.md after a successful run.",
+    "detectedAt": 1781583088255
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "mqg4jzys-05-EDGE-CASES-AND-ERRORS.md",
+      "label": "mqg4jzys-05-EDGE-CASES-AND-ERRORS.md",
+      "size": 37486,
+      "copied": true
+    }
+  ]
+}
